@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>RASP, prototype de l'application</title>
+<meta name="description" content="Prototype interactif de l'application RASP, Réseau d'Accompagnement Social et Professionnel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header id="bar">
+  <div class="seg" role="tablist" aria-label="Vue">
+    <button data-g="view:ios" role="tab">iPhone</button><button data-g="view:android" role="tab">Android</button><button data-g="view:admin" role="tab">Admin<i id="abdg" hidden></i></button>
+  </div>
+  <label class="sel" id="devwrap"><span class="vh">Modèle</span><select id="dev"></select></label>
+  <button class="lnk" data-g="guide:">Comptes démo</button>
+  <button class="lnk" data-g="reset:">Recommencer</button>
+</header>
+<aside id="guide" hidden></aside>
+<main id="stage"></main>
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="screens.js"></script>
+<script src="screens2.js"></script>
+<script src="admin.js"></script>
+<script src="shell.js"></script>
+</body>
+</html>
